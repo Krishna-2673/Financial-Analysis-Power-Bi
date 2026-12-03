@@ -17,15 +17,25 @@ Across the full unfiltered view, the report tracks:
 The left navigation panel provides page switching (`Home`, `Summary`, `Overview`, `Detail`) alongside global filter slicers on the analytical views for **State**, **Grade**, and **Good Vs Bad Loan**.
 
 ### 1. Home (`FINANCIAL ANALYSIS REPORT`)
-* Landing screen featuring title branding, a financial growth visual, and navigation buttons to jump directly into `Summary`, `Overview`, or `Detail`.
+Landing screen featuring title branding, a financial growth visual, and navigation buttons to jump directly into `Summary`, `Overview`, or `Detail`.
+
+![Home Page](home.jpg)
+* **Navigation:** Quick-access buttons for `Home`, `Summary`, `Overview`, and `Detail`.
+* **Visual:** Title banner (`FINANCIAL ANALYSIS REPORT`) paired with a dark-blue financial growth chart graphic.
 
 ### 2. Summary (`FINANCIAL LOAN ANALYSIS | Summary`)
+Portfolio risk and loan status breakdown combining headline KPIs, good-versus-bad loan cards, a percentage donut chart, and a status summary table.
+
+![Summary Page](summary.jpg)
 * **Top KPI Strip:** Displays overall, MTD, and PMTD figures for applications, funded amount, received amount, average interest rate, and average DTI.
-* **Good vs. Bad Loan KPI Cards:** Breaks down loan counts, funded amounts, and received amounts across good and bad loan classifications (including `0.9619044135123042` / `96.19%` good loan share and `3.81%` bad loan share).
+* **Good vs. Bad Loan KPI Cards:** Breaks down loan counts, funded amounts, and received amounts across good and bad loan classifications (`96.19%` good loan share vs. `3.81%` bad loan share).
 * **Donut Breakdown:** Compares `Bad Loan %` (`3.81%`) against `Good Loan %` (`96.19%`).
 * **Loan Status Summary Table:** Compares `Loan_status` (`Fully Paid`, `Charged Off`, `Current`) and `Good vs Bad` mapping across `Total Loan Applications`, `Total Funded Amount`, `Total Received amount`, `Sum of Installment`, `Sum of total_acc`, and `Sum of total_payment`.
 
 ### 3. Overview (`FINANCIAL LOAN ANALYSIS | Overview`)
+Borrower and loan attribute breakdown showing how applications and received funds distribute across tenure, term length, housing, time, and verification status.
+
+![Overview Page](overview.jpg)
 * **Top KPI Strip:** Repeats the 5 core portfolio KPIs with MTD and PMTD comparisons.
 * **Total Loan Applications by Employee Length:** Horizontal bar chart ranking application volume from `10+ years` (`6.3bn`) down through `< 1 year` (`2.9bn`), `2 years` (`2.9bn`), `3 years` (`2.7bn`), and shorter tenure brackets.
 * **Total Received amount by term:** Donut chart comparing `36 months` (`$294.71M`, `62.3%`) and `60 months` (`$178...`, `37...%`).
@@ -34,10 +44,14 @@ The left navigation panel provides page switching (`Home`, `Summary`, `Overview`
 * **Total Received amount by verification_status:** Donut chart splitting received funds across `Source Verified` (`$214.61M`, `45.36%`), `Not Verified` (`$150.91M`, `31.9%`), and `Verified` (`$107.55M`, `22.74%`).
 
 ### 4. Detail (`FINANCIAL LOAN ANALYSIS | DETAILS`)
+Granular loan-level record view for inspecting individual applications alongside global slicers and headline KPIs.
+
+![Detail Page](detail.jpg)
 * **Top KPI Strip:** Repeats the 5 core portfolio KPIs with MTD and PMTD comparisons.
-* **Loan-Level Transaction Table:** Displays individual loan records with `Id`, `Purpose` (such as `car`, `small business`, `home improvement`, `Debt consolidation`, `major purchase`, and `other`), `Home_ownership`, `Grade`, `Sub_grade`, `Issue_date`, `Total Funded Amount`, `Total Received amount`, `Int_rate`, and `Installment`, complete with a totals row at the bottom.
+* **Loan-Level Transaction Table:** Displays individual loan records with `Id`, `Purpose` (`car`, `small business`, `home improvement`, `Debt consolidation`, `major purchase`, `other`), `Home_ownership`, `Grade`, `Sub_grade`, `Issue_date`, `Total Funded Amount`, `Total Received amount`, `Int_rate`, and `Installment`, plus a bottom totals row.
 
 ## Data & Modeling Notes
 
 * **Time Intelligence:** Uses Month-to-Date (`MTD`) and Previous Month-to-Date (`PMTD`) comparisons alongside monthly and `Issue_date` fields.
 * **Risk & Portfolio Segmentation:** Classifies loans by `Grade` / `Sub_grade`, `Loan_status`, and a `Good vs Bad` loan grouping, while tracking borrower attributes (`Home_ownership`, employee length, verification status, DTI) and loan terms (`36 months` vs. `60 months`, `Purpose`).
+```[cite: 12, 13, 14, 15]
