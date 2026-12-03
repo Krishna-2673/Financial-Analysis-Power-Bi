@@ -18,9 +18,9 @@ An interactive Power BI reporting solution designed to evaluate loan application
 
 | Home | Summary |
 | :---: | :---: |
-| ![Home View](images/01_home.png) | ![Summary View](images/02_summary.png) |
+| ![Home View](images/home.png) | ![Summary View](images/summary.png) |
 
 | Overview | Detail |
 | :---: | :---: |
-| ![Overview View](images/03_overview.png) | ![Detail View](images/04_detail.png) |
+| ![Overview View](images/overview.png) | ![Detail View](images/detail.png) |
 
